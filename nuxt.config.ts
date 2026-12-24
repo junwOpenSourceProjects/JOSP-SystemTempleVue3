@@ -29,8 +29,6 @@ export default defineNuxtConfig({
   },
 
   ui: {
-    primary: '#1456f0',
-    gray: 'neutral',
     fonts: false
   }
 })
